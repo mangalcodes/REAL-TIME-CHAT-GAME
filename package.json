@@ -1,0 +1,22 @@
+{
+  "name": "realtimechatgame",
+  "version": "1.0.0",
+  "description": "Anonymous random chat with integrated multiplayer Tic-Tac-Toe",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "keywords": [
+    "socket.io",
+    "express",
+    "chat",
+    "tic-tac-toe",
+    "realtime"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
